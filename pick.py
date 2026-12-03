@@ -60,7 +60,7 @@ def send_telegram(text):
         if not chat:
             continue
         try:
-            r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+            r = requests.post(f"https://api.telegram.org/bot9009445190:AAEs-DYqBPnwWFETiIX3CkGMTIX9aqdCN5k/sendMessage",
                               json={"chat_id": chat, "text": text,
                                     "disable_web_page_preview": True}, timeout=30)
             r.raise_for_status()
