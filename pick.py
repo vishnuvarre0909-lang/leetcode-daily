@@ -55,18 +55,17 @@ def random_problem(exclude_slug):
 
 def send_telegram(text):
     token = os.environ["TELEGRAM_BOT_TOKEN"]
-    for chat in os.environ["5843146728,7013870186,7205655940"].split(","):
+    for chat in os.environ["7013870186","5843146728","7205655940"].split(","):
         chat = chat.strip()
         if not chat:
             continue
         try:
-            r = requests.post(f"https://api.telegram.org/bot9009445190:AAEs-DYqBPnwWFETiIX3CkGMTIX9aqdCN5k/sendMessage",
+            r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
                               json={"chat_id": chat, "text": text,
                                     "disable_web_page_preview": True}, timeout=30)
             r.raise_for_status()
         except Exception as e:
             print(f"Failed for {chat}: {e}")
-
 
 if __name__ == "__main__":
     t1, d1, u1 = daily_challenge()
