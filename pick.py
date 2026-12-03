@@ -55,7 +55,7 @@ def random_problem(exclude_slug):
 
 def send_telegram(text):
     token = os.environ["TELEGRAM_BOT_TOKEN"]
-    for chat in os.environ["7013870186","5843146728","7205655940"].split(","):
+    for chat in os.environ["TELEGRAM_CHAT_ID"].split(","):
         chat = chat.strip()
         if not chat:
             continue
