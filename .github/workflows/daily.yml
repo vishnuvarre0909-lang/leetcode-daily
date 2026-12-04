@@ -2,7 +2,7 @@ name: Daily LeetCode problems
 
 on:
   schedule:
-    - cron: "5 15 * * *"   
+    - cron: "23  2 * * *"   
   workflow_dispatch:        
 
 jobs:
